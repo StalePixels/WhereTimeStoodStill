@@ -1,0 +1,6 @@
+../rules/menu.c
+../rules/places.c
+../rules/camera.c
+../rules/map.c
+../rules/travel.c
+../rules/control.c
