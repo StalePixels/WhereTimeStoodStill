@@ -2,6 +2,18 @@
 
 A mod of the Ocean and Denton Designs Spectrum game Where Time Stood Still for the ZX Spectrum Next, with 256-colour pictures. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE). It needs a Next with 2 MB of RAM.
 
+<img src="docs/screenshots/dinosaur.png" width="256" height="192" alt="A large green dinosaur comes at the four under a cliff"> <img src="docs/screenshots/attack.png" width="256" height="192" alt="A flying reptile and a native at the wreck of the plane"> <img src="docs/screenshots/night.png" width="256" height="192" alt="The four sleep at night, with the menu open">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Where Time Stood Still Enhancer](https://spun.nextbestnetwork.com/catalogue/pb5qzv). On a Next with SPUN:
+
+```
+.spun get pb5qzv
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/pb5qzv/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/where_time_stood_still](https://www.stalepixels.com/dev/spooge/where_time_stood_still/).
+
 ## The game
 
 A plane has come down on a plateau where dinosaurs still live. Jarret, the pilot, has to bring Clive, Gloria and Dirk home. They follow him, but they get hungry, thirsty and tired, and they have minds of their own.
